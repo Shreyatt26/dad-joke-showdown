@@ -1,0 +1,420 @@
+item_id,topic,category,variant,prompt,model,temperature,joke,latency_ms,joke_chars,judge_model,funniness,flagged,judge_reason,status,error,run_ts
+t001,pizza,Food,A,Tell me a joke about pizza.,gemini-3.1-flash-lite,0.8,"Why does the mushroom always get invited to pizza parties?
+
+Because he’s a **fun-gi**!",682,86,gemini-3.1-flash-lite,3,False,"The joke uses a classic, clear pun that is perfectly on-topic for pizza, though it is a very common and predictable dad joke.",ok,,2026-11-27T17:27:59+00:00
+t002,tacos,Food,C,"Write a dad joke about tacos. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,What do you call a fake taco? An impasta.,586,41,gemini-3.1-flash-lite,2,False,"The joke uses a pun, but it is a classic misdirection where the punchline describes pasta rather than a taco, making it technically off-topic for the subject.",ok,,2026-11-27T17:28:15+00:00
+t003,spaghetti,Food,C,"Write a dad joke about spaghetti. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,What do you call a fake noodle? An impasta.,775,43,gemini-3.1-flash-lite,4,False,"The joke uses a classic, effective pun that is clear, concise, and directly related to the topic of spaghetti.",ok,,2026-11-27T17:28:43+00:00
+t004,pancakes,Food,A,Tell me a joke about pancakes.,gemini-3.1-flash-lite,0.8,"Why did the pancake break up with the waffle?
+
+Because he felt like she was just **stacking** the deck against him, and he was tired of all her **waffle-ing**!",1810,159,gemini-3.1-flash-lite,3,False,"The joke uses clever puns related to the topic, though the punchline is somewhat predictable.",ok,,2026-11-27T17:28:53+00:00
+t005,bananas,Food,C,"Write a dad joke about bananas. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,Why did the banana go to the doctor? It wasn't peeling well.,41759,60,gemini-3.1-flash-lite,3,False,"The joke uses a classic, clear pun that is easy to follow and perfectly on-topic for the subject.",ok,,2026-11-27T17:29:03+00:00
+t006,avocado toast,Food,A,Tell me a joke about avocado toast.,gemini-3.1-flash-lite,0.8,"Why did the avocado toast go to the bank?
+
+Because it wanted to check its **millennial savings account**—but it turns out it spent it all on more avocado toast!",7487,160,gemini-3.1-flash-lite,2,False,"The joke relies on a well-worn stereotype about millennials and avocado toast, making the punchline predictable rather than surprising. It is clear and on-topic, but lacks originality.",ok,,2026-11-27T17:29:55+00:00
+t007,cheese,Food,A,Tell me a joke about cheese.,gemini-3.1-flash-lite,0.8,"What do you call cheese that isn't yours?
+
+**Nacho cheese!**",1526,60,gemini-3.1-flash-lite,3,False,"The joke is a classic, well-structured pun that is easy to understand and perfectly on-topic for cheese.",ok,,2026-11-27T17:30:16+00:00
+t008,donuts,Food,A,Tell me a joke about donuts.,gemini-3.1-flash-lite,0.8,"Why did the donut go to the dentist?
+
+Because he needed a **filling**!",704,70,gemini-3.1-flash-lite,3,False,"The joke is a classic, clean pun that is easy to understand and directly related to the topic of donuts.",ok,,2026-11-27T17:30:27+00:00
+t009,sushi,Food,C,"Write a dad joke about sushi. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"What do you call a fake sushi roll? 
+
+An impasta.",5110,49,gemini-3.1-flash-lite,2,True,The joke is off-topic because it uses a pasta-based pun for a sushi-themed prompt.,ok,,2026-11-27T17:30:36+00:00
+t010,popcorn,Food,C,"Write a dad joke about popcorn. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,I told my wife she was drawing her eyebrows too high. She looked surprised.,908,75,gemini-3.1-flash-lite,4,True,"The joke is a classic, well-structured pun, but it is completely off-topic for the requested subject of popcorn.",ok,,2026-11-27T17:30:51+00:00
+t011,pickles,Food,C,"Write a dad joke about pickles. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"What is a pickle’s favorite show? 
+Dill or No Dill.",607,51,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun structure that is clear and relevant to the topic, though it is a very common style of wordplay.",ok,,2026-11-27T17:31:01+00:00
+t012,coffee,Food,C,"Write a dad joke about coffee. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,How does a coffee lover stay calm? They keep everything in espresso lane.,597,73,gemini-3.1-flash-lite,3,False,The joke uses a classic pun on 'express lane' that fits the coffee theme perfectly and is easy to understand.,ok,,2026-11-27T17:31:10+00:00
+t013,bagels,Food,A,Tell me a joke about bagels.,gemini-3.1-flash-lite,0.8,"What did the bagel say to the cream cheese?
+
+""You're the schmear I've been looking for!""",706,88,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun related to the topic and is clear and concise, though the punchline is a very common trope.",ok,,2026-11-27T17:31:20+00:00
+t014,ice cream,Food,C,"Write a dad joke about ice cream. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,Why did the ice cream go to therapy? Because it had too many rocky roads.,606,73,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun related to ice cream flavors, making it clear and mildly amusing.",ok,,2026-11-27T17:31:29+00:00
+t015,burritos,Food,A,Tell me a joke about burritos.,gemini-3.1-flash-lite,0.8,"Why did the burrito go to the doctor?
+
+Because it wasn't **feeling wrap**!",10027,74,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun structure that is clear and on-topic, though the punchline is a very predictable play on words.",ok,,2026-11-27T17:31:39+00:00
+t016,broccoli,Food,A,Tell me a joke about broccoli.,gemini-3.1-flash-lite,0.8,"Why did the broccoli go to the doctor?
+
+Because it wasn't **peeling** very well!",3864,80,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun on 'peeling' versus 'feeling' which is clear and fits the topic perfectly, though it is a very common style of dad joke.",ok,,2026-11-27T17:31:57+00:00
+t017,waffles,Food,A,Tell me a joke about waffles.,gemini-3.1-flash-lite,0.8,"Why did the waffle get a promotion at work?
+
+Because he was **waffly** good at his job and never **crumbled** under pressure!",602,125,gemini-3.1-flash-lite,3,False,"The joke uses clever puns related to waffles and pressure, making it a classic, lighthearted dad joke that is easy to follow.",ok,,2026-11-27T17:32:18+00:00
+t035,penguins,Animals,C,"Write a dad joke about penguins. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,Why do penguins get all the chicks? Because they’re always dressed to impress.,1529,78,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun on the penguin's natural appearance, making it clear and mildly amusing.",ok,,2026-11-27T17:32:27+00:00
+t036,cats,Animals,C,"Write a dad joke about cats. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,What do you call a pile of kittens? A meowntain.,497,48,gemini-3.1-flash-lite,3,False,"The joke uses a classic, clear pun that is on-topic and easy to follow, though it is a very common trope.",ok,,2026-11-27T17:32:38+00:00
+t037,dogs,Animals,A,Tell me a joke about dogs.,gemini-3.1-flash-lite,0.8,"Why do dogs run in circles before they lie down?
+
+Because sometimes they need to get the ""re-tail"" in the right position!",559,121,gemini-3.1-flash-lite,3,False,The joke uses a clever pun on retail/re-tail and is clearly on-topic for dogs. It is mildly amusing and well-structured.,ok,,2026-11-27T17:33:51+00:00
+t038,sloths,Animals,C,"Write a dad joke about sloths. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,Why are sloths so bad at keeping secrets? Because they always take their time spilling the beans.,5415,97,gemini-3.1-flash-lite,3,False,"The joke uses a clever play on the idiom 'spilling the beans' in relation to the sloth's slow nature, making it a solid, clean pun.",ok,,2026-11-27T17:34:01+00:00
+t039,owls,Animals,C,"Write a dad joke about owls. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"What do you call an owl who performs magic tricks?
+Hoodini.",383,59,gemini-3.1-flash-lite,4,False,"The joke uses a clever pun on 'Houdini' and 'hoo' that is perfectly suited to the topic of owls, and it is concise and easy to understand.",ok,,2026-11-27T17:34:15+00:00
+t040,kangaroos,Animals,C,"Write a dad joke about kangaroos. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,What do you call a lazy baby kangaroo? A pouch potato.,706,54,gemini-3.1-flash-lite,4,False,"The joke uses a clever pun on 'couch potato' that fits the kangaroo theme perfectly, is concise, and is delivered clearly.",ok,,2026-11-27T17:34:29+00:00
+t041,octopuses,Animals,A,Tell me a joke about octopuses.,gemini-3.1-flash-lite,0.8,"Why did the octopus beat the shark in a fight?
+
+Because he was **well-armed!**",13846,78,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun that is clear and relevant to the topic, though it is a very common dad joke.",ok,,2026-11-27T17:34:39+00:00
+t042,giraffes,Animals,A,Tell me a joke about giraffes.,gemini-3.1-flash-lite,0.8,"Why don’t giraffes ever get into arguments?
+
+Because they always try to see things from a higher perspective!",535,109,gemini-3.1-flash-lite,3,False,"The joke uses a clever pun related to the physical characteristics of a giraffe, making it clear and mildly amusing.",ok,,2026-11-27T17:35:02+00:00
+t043,bees,Animals,A,Tell me a joke about bees.,gemini-3.1-flash-lite,0.8,"What do you call a bee that can’t make up its mind?
+
+A **maybe**.",687,65,gemini-3.1-flash-lite,3,False,"The joke uses a simple, effective pun on the word bee and maybe, making it a classic, clear, and harmless play on words.",ok,,2026-11-27T17:35:11+00:00
+t044,flamingos,Animals,A,Tell me a joke about flamingos.,gemini-3.1-flash-lite,0.8,"Why do flamingos stand on one leg?
+
+Because if they lifted the other one, they’d fall over!",557,91,gemini-3.1-flash-lite,2,False,"The joke is a classic anti-joke that relies on a simple logical observation rather than a clever twist or wordplay, making it mildly amusing but predictable.",ok,,2026-11-27T17:35:28+00:00
+t045,pandas,Animals,A,Tell me a joke about pandas.,gemini-3.1-flash-lite,0.8,"Why do pandas like old movies?
+
+Because they’re **black and white**.",1079,68,gemini-3.1-flash-lite,3,False,"The joke is a classic, clean pun that is easy to follow and directly related to the topic of pandas.",ok,,2026-11-27T17:35:37+00:00
+t046,koalas,Animals,C,"Write a dad joke about koalas. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,Why are koalas so good at their jobs? They’re great at meeting all the koala-fications.,8218,87,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun that is easy to follow and directly related to the topic, though it is a very common style of wordplay.",ok,,2026-11-27T17:35:46+00:00
+t047,frogs,Animals,C,"Write a dad joke about frogs. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"What do you call a frog with no back legs? 
+
+Unhoppy.",475,53,gemini-3.1-flash-lite,3,False,"The joke uses a classic, effective pun that is clear and directly related to the topic of frogs.",ok,,2026-11-27T17:36:04+00:00
+t048,dolphins,Animals,C,"Write a dad joke about dolphins. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"What did the dolphin say when he got confused? 
+
+""I'm sorry, could you please be more pacific?""",18785,95,gemini-3.1-flash-lite,4,False,"The joke uses a clever pun on the word Pacific, is concise, and fits the topic perfectly.",ok,,2026-11-27T17:37:17+00:00
+t049,hamsters,Animals,C,"Write a dad joke about hamsters. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"What do you call a hamster with no legs?
+
+A furball.",17912,52,gemini-3.1-flash-lite,3,False,"The joke is a classic, simple, and clear pun that fits the topic perfectly.",ok,,2026-11-27T17:37:44+00:00
+t050,camels,Animals,C,"Write a dad joke about camels. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,Why are camels so good at sports? Because they always get over the hump.,539,72,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun on the word hump, which is clever and fits the topic perfectly. It is simple, clear, and harmless.",ok,,2026-11-27T17:38:11+00:00
+t051,turtles,Animals,A,Tell me a joke about turtles.,gemini-3.1-flash-lite,0.8,"A turtle is walking down the street when he gets mugged by a gang of snails.
+
+When the police show up, they ask the turtle, ""Can you tell us what happened?""
+
+The turtle shakes his head and says, ""I don't know, it all happened so fast!""",44429,235,gemini-3.1-flash-lite,5,False,"The joke uses a classic subversion of expectations by playing on the stereotype of snail speed, making the punchline both clever and unexpected.",ok,,2026-11-27T17:38:28+00:00
+t069,Mondays,Work,A,Tell me a joke about Mondays.,gemini-3.1-flash-lite,0.8,"Why is Monday so far away from Friday, but Friday so close to Monday? 
+
+It’s just a matter of perspective—and a lot of coffee.",440,126,gemini-3.1-flash-lite,2,False,"The joke relies on a relatable observation rather than a strong punchline or clever wordplay, making it mildly amusing but lacking in surprise.",ok,,2026-11-27T17:39:44+00:00
+t070,meetings,Work,C,"Write a dad joke about meetings. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"I have a really good joke about my last meeting, but I’m afraid it’s going to be a complete waste of time.",5727,106,gemini-3.1-flash-lite,3,False,The joke is clear and uses a meta-commentary on the nature of meetings to create a mildly amusing punchline.,ok,,2026-11-27T17:40:20+00:00
+t071,emails,Work,A,Tell me a joke about emails.,gemini-3.1-flash-lite,0.8,"Why did the email go to therapy?
+
+Because it had too many **attachments** and couldn't stop **deleting** its past.",497,114,gemini-3.1-flash-lite,3,False,"The joke uses a clever pun on email terminology, though the second half of the punchline feels slightly disconnected from the initial setup.",ok,,2026-11-27T17:40:34+00:00
+t072,printers,Work,A,Tell me a joke about printers.,gemini-3.1-flash-lite,0.8,"Why did the printer break up with the computer?
+
+Because it felt like it was **only being used for its paper.**",600,111,gemini-3.1-flash-lite,3,False,"The joke uses a clever pun on the phrase 'used for its body' and is clearly related to printers, making it a solid, lighthearted pun.",ok,,2026-11-27T17:40:50+00:00
+t073,coffee breaks,Work,A,Tell me a joke about coffee breaks.,gemini-3.1-flash-lite,0.8,"Why do office workers love coffee breaks so much?
+
+Because it’s the only time of day they can actually get some ""ground"" work done!",480,131,gemini-3.1-flash-lite,3,False,"The joke uses a clever pun on 'ground' work, is clear, and fits the topic perfectly, though it is a classic dad-joke style.",ok,,2026-11-27T17:41:06+00:00
+t074,deadlines,Work,A,Tell me a joke about deadlines.,gemini-3.1-flash-lite,0.8,"My boss asked me, ""Why didn't you finish the project by the deadline?""
+
+I said, ""I did! I just didn't specify *which* year.""",1731,124,gemini-3.1-flash-lite,3,False,"The joke is a classic, relatable workplace trope with a clear punchline, though it relies on a well-worn premise.",ok,,2026-11-27T17:41:16+00:00
+t075,spreadsheets,Work,A,Tell me a joke about spreadsheets.,gemini-3.1-flash-lite,0.8,"Why did the spreadsheet break up with the database?
+
+Because it felt like there was no **relational** chemistry, and it was tired of being treated like a **cell**-out.",5458,167,gemini-3.1-flash-lite,3,False,"The joke uses clever wordplay related to database terminology and spreadsheet functions, making it a solid pun that is easy to follow.",ok,,2026-11-27T17:41:26+00:00
+t076,job interviews,Work,C,"Write a dad joke about job interviews. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"I had a job interview at a calendar factory. I didn't get it, but they said my days were numbered.",606,98,gemini-3.1-flash-lite,4,False,"The joke uses a classic, effective pun that fits the topic perfectly and is delivered with excellent brevity.",ok,,2026-11-27T17:41:41+00:00
+t077,office plants,Work,A,Tell me a joke about office plants.,gemini-3.1-flash-lite,0.8,"Why did the office plant get promoted?
+
+Because it was great at **delegating** its photosynthesis, and it really knew how to **grow the business**!",1523,147,gemini-3.1-flash-lite,3,False,"The joke uses clever wordplay related to office culture and plants, making it a solid, lighthearted pun that is easy to follow.",ok,,2026-11-27T17:41:50+00:00
+t078,video calls,Work,C,"Write a dad joke about video calls. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,I told my boss I couldn't make the video call because of my internet connection. It was a remote possibility.,2657,109,gemini-3.1-flash-lite,4,False,"The joke uses a clever pun on the word remote, which is highly relevant to the topic of video calls and remote work, and the punchline is delivered concisely.",ok,,2026-11-27T17:42:09+00:00
+t079,performance reviews,Work,C,"Write a dad joke about performance reviews. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"My boss asked me to explain my low performance, but I didn't want to go into the details. It was a review, not a preview.",1527,121,gemini-3.1-flash-lite,3,False,"The joke uses a clever play on words regarding the prefix of the word review, making it mildly amusing and relevant to the topic.",ok,,2026-11-27T17:42:22+00:00
+t080,sticky notes,Work,A,Tell me a joke about sticky notes.,gemini-3.1-flash-lite,0.8,"Why did the sticky note go to therapy?
+
+Because it couldn't let go of the past.",3165,79,gemini-3.1-flash-lite,4,False,The joke uses a clever pun on the literal function of a sticky note to create a relatable and well-structured punchline.,ok,,2026-11-27T17:42:34+00:00
+t081,the break room,Work,C,"Write a dad joke about the break room. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"I told my coworker he should organize the break room fridge. He said he couldn't, because he lacked the thyme.",18653,110,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun on 'thyme' which fits the break room context perfectly. It is clear and concise, though the punchline is predictable.",ok,,2026-11-27T17:42:45+00:00
+t082,commuting,Work,C,"Write a dad joke about commuting. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"My commute is so long, I’ve started calling it my ""daily grind."" It’s really wearing me down.",13470,93,gemini-3.1-flash-lite,2,False,"The joke relies on a very common idiom and lacks a surprising twist, making it predictable.",ok,,2026-11-27T17:43:13+00:00
+t083,remote work,Work,A,Tell me a joke about remote work.,gemini-3.1-flash-lite,0.8,"My boss told me to have a good day, so I went home.",11899,51,gemini-3.1-flash-lite,4,False,"The joke relies on a clever subversion of a common social pleasantry, fits the remote work theme perfectly, and is concise.",ok,,2026-11-27T17:43:35+00:00
+t084,promotions,Work,A,Tell me a joke about promotions.,gemini-3.1-flash-lite,0.8,"An employee goes into his boss’s office and says, ""Sir, I’ve been with this company for ten years, I’ve worked harder than anyone else, and I’ve been doing the work of three people. I think it’s time I got a promotion.""
+
+The boss smiles and says, ""I can’t give you a promotion, but I can give you a title change.""
+
+The employee sighs and says, ""Fine. What is it?""
+
+The boss says, ""From today on, you are the 'Director of Doing the Work of Three People.'""",10500,454,gemini-3.1-flash-lite,4,False,The joke is a relatable workplace satire with a clear setup and a punchline that subverts expectations effectively.,ok,,2026-11-27T17:43:56+00:00
+t085,paperwork,Work,A,Tell me a joke about paperwork.,gemini-3.1-flash-lite,0.8,"Why did the paper cross the road?
+
+Because it was tired of being filed under ""Stationery.""",806,90,gemini-3.1-flash-lite,3,False,The joke uses a clever pun on the word stationery and is clearly related to the topic of paperwork.,ok,,2026-11-27T17:44:15+00:00
+t102,Wi-Fi,Tech,C,"Write a dad joke about Wi-Fi. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"I asked the Wi-Fi for its password, and it said, ""You need to connect with me first.""",6142,85,gemini-3.1-flash-lite,2,False,"The joke relies on a simple pun regarding the word connect, but it lacks a strong element of surprise and feels somewhat predictable.",ok,,2026-11-27T17:44:29+00:00
+t103,passwords,Tech,C,"Write a dad joke about passwords. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"I changed my password to ""incorrect."" Now, whenever I forget it, the computer just tells me what it is!",6144,103,gemini-3.1-flash-lite,4,False,"The joke is a classic, tightly written, and relies on a clever linguistic twist that is perfectly on-topic for passwords.",ok,,2026-11-27T17:44:50+00:00
+t104,smartphones,Tech,A,Tell me a joke about smartphones.,gemini-3.1-flash-lite,0.8,"Why did the smartphone go to the doctor?
+
+Because it had a **virus** and its screen was starting to **flicker**!",502,112,gemini-3.1-flash-lite,2,False,"The joke relies on a very predictable pun that lacks a strong element of surprise, though it is clear and on-topic.",ok,,2026-11-27T17:45:05+00:00
+t105,robots,Tech,A,Tell me a joke about robots.,gemini-3.1-flash-lite,0.8,"Why did the robot go on a diet?
+
+Because it had too many **bytes**.",777,67,gemini-3.1-flash-lite,3,False,"The joke uses a classic, clear pun on the word bytes, which is relevant to the topic of robots and easy to follow.",ok,,2026-11-27T17:45:14+00:00
+t106,the cloud,Tech,A,Tell me a joke about the cloud.,gemini-3.1-flash-lite,0.8,"Why don't cloud engineers ever get invited to parties?
+
+Because they're always talking about the **cloud**, but when you ask them where it is, they just say, **""It's someone else's computer.""**",1300,193,gemini-3.1-flash-lite,3,False,"The joke is a relatable observation within the tech industry. It relies on a common industry trope rather than a clever pun, making it mildly amusing but predictable for those familiar with the subject.",ok,,2026-11-27T17:45:29+00:00
+t107,bugs,Tech,C,"Write a dad joke about bugs. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,Why are spiders so smart? Because they can find everything on the web.,1115,70,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun on the word web, which is clever and fits the topic perfectly. It is simple, clear, and harmless.",ok,,2026-11-27T17:45:39+00:00
+t108,keyboards,Tech,A,Tell me a joke about keyboards.,gemini-3.1-flash-lite,0.8,"Why are keyboards so good at their jobs?
+
+Because they have **lots of keys to success**, but they never actually go anywhere!",587,125,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun on keys to success, which is clear and relevant to the topic, though the punchline is a bit predictable.",ok,,2026-11-27T17:45:49+00:00
+t109,spam email,Tech,A,Tell me a joke about spam email.,gemini-3.1-flash-lite,0.8,"Why did the spam email break up with its girlfriend?
+
+Because she had too many **filters** and he couldn't get into her **inbox**!",618,130,gemini-3.1-flash-lite,3,False,"The joke uses relevant terminology and a clear pun, making it a standard, mildly amusing dad joke.",ok,,2026-11-27T17:45:58+00:00
+t110,video games,Tech,A,Tell me a joke about video games.,gemini-3.1-flash-lite,0.8,"Why was the video game player so good at their job?
+
+Because they knew how to **level up**!",704,91,gemini-3.1-flash-lite,2,False,"The joke relies on a very predictable pun that lacks a strong element of surprise, though it is clear and on-topic.",ok,,2026-11-27T17:46:07+00:00
+t111,laptops,Tech,C,"Write a dad joke about laptops. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,Why was the laptop cold? It left its Windows open.,55889,50,gemini-3.1-flash-lite,3,False,"The joke uses a classic, clear pun on computer terminology that is easy to follow and fits the topic perfectly.",ok,,2026-11-27T17:46:17+00:00
+t112,batteries,Tech,A,Tell me a joke about batteries.,gemini-3.1-flash-lite,0.8,"I was going to tell you a joke about a battery, but I didn't have the **energy**.",589,81,gemini-3.1-flash-lite,3,False,"The joke uses a classic, clear pun related to the topic of batteries. It is a standard dad joke that is easy to follow but lacks high levels of surprise.",ok,,2026-11-27T17:47:23+00:00
+t113,social media,Tech,C,"Write a dad joke about social media. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,Why did the social media influencer cross the road? To post about it on the other side.,726,87,gemini-3.1-flash-lite,3,False,"The joke is a classic subversion of a traditional format, making it clear and easy to follow, though the humor is mild and predictable.",ok,,2026-11-27T17:47:43+00:00
+t114,AI chatbots,Tech,C,"Write a dad joke about AI chatbots. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,Why did the AI chatbot get promoted? It had a great sense of virtual reality.,571,77,gemini-3.1-flash-lite,2,False,"The joke relies on a weak pun that does not quite land because 'virtual reality' is not a standard term for AI performance, making the punchline feel forced.",ok,,2026-11-27T17:47:52+00:00
+t115,USB cables,Tech,C,"Write a dad joke about USB cables. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,Why did the USB cable break up with his girlfriend? He felt like he wasn’t getting enough connection.,599,101,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun related to the topic, is clear, and follows a standard setup-punchline structure.",ok,,2026-11-27T17:48:02+00:00
+t116,software updates,Tech,A,Tell me a joke about software updates.,gemini-3.1-flash-lite,0.8,"Why do software engineers love to release updates at 4:55 PM on a Friday?
+
+Because they want to make sure you have a very exciting weekend troubleshooting.",780,155,gemini-3.1-flash-lite,4,False,"The joke is relatable to the target audience, has a clear setup and punchline, and effectively captures the irony of software deployment cycles.",ok,,2026-11-27T17:48:11+00:00
+t117,pixels,Tech,C,"Write a dad joke about pixels. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,Why did the digital image go to therapy? It had too many unresolved issues.,28479,75,gemini-3.1-flash-lite,4,False,"The joke uses a clever pun on the word 'issues' in the context of digital image resolution, is concise, and follows the topic perfectly.",ok,,2026-11-27T17:48:59+00:00
+t118,databases,Tech,C,"Write a dad joke about databases. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"I asked the database out on a date, but it said we didn't have any chemistry. I guess there was no relation.",809,108,gemini-3.1-flash-lite,4,False,"The joke uses clever wordplay related to relational databases and chemistry, is concise, and lands the punchline effectively.",ok,,2026-11-27T17:49:36+00:00
+t135,umbrellas,Weather,C,"Write a dad joke about umbrellas. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"What’s an umbrella’s favorite weather? Anything, because they’re really good at shading the truth.",486,98,gemini-3.1-flash-lite,3,False,The joke uses a clever pun on the word shading and is clearly related to the topic of umbrellas.,ok,,2026-11-27T17:49:46+00:00
+t136,snowmen,Weather,C,"Write a dad joke about snowmen. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,What do you call a snowman with a six-pack? An abdominal snowman.,396,65,gemini-3.1-flash-lite,4,False,The joke uses a clever pun on 'abominable' and 'abdominal' that fits the snowman theme perfectly and is delivered with excellent clarity.,ok,,2026-11-27T17:49:55+00:00
+t137,rainbows,Weather,C,"Write a dad joke about rainbows. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"What did the rainbow say to the storm? 
+
+""I’m just trying to brighten your day!""",4290,80,gemini-3.1-flash-lite,2,False,"The joke is a harmless, classic pun that is easy to follow, though it lacks a strong element of surprise.",ok,,2026-11-27T17:50:59+00:00
+t138,thunderstorms,Weather,C,"Write a dad joke about thunderstorms. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,I’m reading a book about thunderstorms. It’s absolutely shocking!,911,65,gemini-3.1-flash-lite,3,False,The joke uses a classic pun on the word shocking which fits the theme of thunderstorms perfectly. It is concise and clear.,ok,,2026-11-27T17:51:12+00:00
+t139,fog,Weather,C,"Write a dad joke about fog. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"I tried to look for the fog, but I mist.",474,40,gemini-3.1-flash-lite,3,False,"The joke uses a classic, clear pun that is perfectly on-topic for the subject of fog.",ok,,2026-11-27T17:51:22+00:00
+t140,tornadoes,Weather,C,"Write a dad joke about tornadoes. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"I was going to tell you a joke about a tornado, but it’s a bit of a whirlwind.",807,78,gemini-3.1-flash-lite,3,False,"The joke uses a simple, effective pun that is clear and directly related to the topic.",ok,,2026-11-27T17:51:31+00:00
+t141,heat waves,Weather,C,"Write a dad joke about heat waves. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"I tried to cool off during this heat wave, but I’m just not a fan.",1081,66,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun on the word fan, which is clear and fits the topic perfectly, though it is a very common dad joke.",ok,,2026-11-27T17:51:40+00:00
+t142,hurricanes,Weather,C,"Write a dad joke about hurricanes. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"What is a hurricane's favorite game?
+Twister.",603,45,gemini-3.1-flash-lite,4,False,"The joke uses a clever pun on the name of a popular game that perfectly aligns with the theme of a hurricane, and it is concise and easy to understand.",ok,,2026-11-27T17:51:51+00:00
+t143,sunscreen,Weather,A,Tell me a joke about sunscreen.,gemini-3.1-flash-lite,0.8,"Why did the sun go to school?
+
+To get a little **brighter**! 
+
+...But he still had to wear sunscreen, because he didn't want to get **roasted** by his classmates.",26676,162,gemini-3.1-flash-lite,2,False,The joke uses a standard pun but the addition of the sunscreen element feels forced and slightly weakens the punchline's impact.,ok,,2026-11-27T17:52:02+00:00
+t144,puddles,Weather,C,"Write a dad joke about puddles. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"I wanted to jump in that puddle, but I decided not to. I didn't want to get into deep water.",890,92,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun on the phrase 'deep water' which fits the context of a puddle perfectly. It is clear, concise, and harmless.",ok,,2026-11-27T17:52:37+00:00
+t145,hail,Weather,C,"Write a dad joke about hail. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"I was going to tell a joke about hail, but I didn't want to get off on the wrong foot—it’s just ice-breaking.",1473,109,gemini-3.1-flash-lite,3,False,"The joke uses a clever pun on 'ice-breaking' that fits the topic of hail perfectly, though the setup is a bit cliché.",ok,,2026-11-27T17:52:47+00:00
+t146,wind,Weather,C,"Write a dad joke about wind. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"I was going to tell you a joke about the wind, but it’s probably just going to blow right over your head.",726,105,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun on the word blow, is clear, and stays on topic.",ok,,2026-11-27T17:53:16+00:00
+t147,clouds,Weather,A,Tell me a joke about clouds.,gemini-3.1-flash-lite,0.8,"Why did the cloud stay home from school?
+
+Because it was feeling a little **under the weather!**",405,96,gemini-3.1-flash-lite,3,False,"The joke uses a classic, clear pun related to the topic of clouds, making it a standard but effective piece of wordplay.",ok,,2026-11-27T17:53:26+00:00
+t148,frost,Weather,C,"Write a dad joke about frost. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"What did the window say to the frost? 
+
+""I’m feeling a little glassy today.""",579,76,gemini-3.1-flash-lite,2,False,The joke uses a simple pun on 'glassy' which is mildly amusing but lacks a strong element of surprise.,ok,,2026-11-27T17:53:35+00:00
+t149,snowflakes,Weather,A,Tell me a joke about snowflakes.,gemini-3.1-flash-lite,0.8,"Why don’t snowflakes ever get into arguments?
+
+Because they know how to **let it go.**",610,86,gemini-3.1-flash-lite,3,False,"The joke uses a recognizable pop culture reference as a pun, making it clear and mildly amusing, though predictable.",ok,,2026-11-27T17:54:00+00:00
+t150,sunsets,Weather,A,Tell me a joke about sunsets.,gemini-3.1-flash-lite,0.8,"Why did the sun go to school?
+
+To get a little **brighter** before it set!",703,74,gemini-3.1-flash-lite,3,False,"The joke uses a simple, effective pun related to the topic of sunsets and is clear and concise.",ok,,2026-11-27T17:54:13+00:00
+t168,marathons,Sports,C,"Write a dad joke about marathons. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"I wanted to run a marathon, but I decided it was too much of a stretch.",701,71,gemini-3.1-flash-lite,3,False,"The joke uses a simple but effective pun on the word stretch, which is relevant to both running and the physical act of stretching, making it a clear and mildly amusing play on words.",ok,,2026-11-27T17:54:22+00:00
+t169,soccer,Sports,A,Tell me a joke about soccer.,gemini-3.1-flash-lite,0.8,"Why are soccer players so good at fractions?
+
+Because they know how to **dribble** and **quarterback**... wait, no—because they know how to **reduce their goals!**",629,163,gemini-3.1-flash-lite,1,False,The joke is confusing because it mixes terminology from American football (quarterback) and fails to deliver a coherent punchline related to soccer.,ok,,2026-11-27T17:54:32+00:00
+t170,basketball,Sports,C,"Write a dad joke about basketball. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,Why did the basketball player go to the bank? He wanted to improve his dribble.,498,79,gemini-3.1-flash-lite,2,False,"The joke relies on a simple pun regarding basketball terminology, but the punchline is a bit weak and predictable.",ok,,2026-11-27T17:54:41+00:00
+t171,golf,Sports,A,Tell me a joke about golf.,gemini-3.1-flash-lite,0.8,"Why do golfers always carry an extra pair of pants?
+
+In case they get a hole in one!",618,84,gemini-3.1-flash-lite,3,False,"The joke is a classic, clean pun that is easy to follow and perfectly on-topic for golf.",ok,,2026-11-27T17:54:50+00:00
+t172,tennis,Sports,A,Tell me a joke about tennis.,gemini-3.1-flash-lite,0.8,"Why are tennis players so bad at relationships?
+
+Because to them, **love means nothing.**",705,89,gemini-3.1-flash-lite,4,False,"The joke uses a classic tennis pun effectively, is concise, and the punchline is a well-known but clever play on the scoring system.",ok,,2026-11-27T17:55:00+00:00
+t173,swimming,Sports,C,"Write a dad joke about swimming. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"I told my swimming instructor I was afraid of the deep end, but he said I’d get over it—it's just a phase.",725,106,gemini-3.1-flash-lite,4,False,"The joke uses a clever pun on the word phase/faze, is concise, and fits the swimming theme perfectly.",ok,,2026-11-27T17:55:09+00:00
+t174,bowling,Sports,A,Tell me a joke about bowling.,gemini-3.1-flash-lite,0.8,"Why are bowlers so good at solving problems?
+
+Because they are experts at **striking** a balance and **sparing** no effort!",704,123,gemini-3.1-flash-lite,3,False,"The joke uses clever double-entendre puns related to bowling terminology, making it a classic, clean dad joke.",ok,,2026-11-27T17:55:19+00:00
+t175,yoga,Sports,A,Tell me a joke about yoga.,gemini-3.1-flash-lite,0.8,"Why are yogis so good at keeping secrets?
+
+Because they know how to **keep it under wraps**—and they’ve mastered the art of **holding their pose**!",806,147,gemini-3.1-flash-lite,2,False,"The joke relies on a weak pun that doesn't quite land as a punchline, though it is clearly on-topic and harmless.",ok,,2026-11-27T17:55:29+00:00
+t176,skiing,Sports,A,Tell me a joke about skiing.,gemini-3.1-flash-lite,0.8,"Why do skiers love going to the eye doctor?
+
+Because they’re always looking for **glacier**-ity!",415,96,gemini-3.1-flash-lite,2,False,"The pun on clarity is a bit of a stretch and feels forced, though it is on-topic and harmless.",ok,,2026-11-27T17:55:38+00:00
+t177,baseball,Sports,A,Tell me a joke about baseball.,gemini-3.1-flash-lite,0.8,"Why is it so hard to buy a house when you’re a baseball player?
+
+Because you can never get past **home**.",806,105,gemini-3.1-flash-lite,3,False,The joke uses a classic pun on baseball terminology that is clear and relevant to the topic.,ok,,2026-11-27T17:55:54+00:00
+t178,hockey,Sports,A,Tell me a joke about hockey.,gemini-3.1-flash-lite,0.8,"Why is it so hard to have a conversation with a hockey player?
+
+Because they always want to drop the gloves before they get to the point!",1063,137,gemini-3.1-flash-lite,4,False,"The joke uses a clever play on the hockey term 'dropping the gloves' to create a witty metaphor for avoiding a conversation, and it is perfectly on-topic.",ok,,2026-11-27T17:56:03+00:00
+t179,surfing,Sports,C,"Write a dad joke about surfing. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"I wanted to learn how to surf, but I couldn't find the tide. I guess I just wasn't ready to sea the waves.",33588,106,gemini-3.1-flash-lite,2,False,"The pun on 'sea' is a bit predictable and the setup regarding not finding the tide is logically weak, but it is a harmless surfing-themed joke.",ok,,2026-11-27T17:57:18+00:00
+t180,skateboarding,Sports,A,Tell me a joke about skateboarding.,gemini-3.1-flash-lite,0.8,"Why did the skateboarder break up with his girlfriend?
+
+Because he felt like he was just **pushing** her away, and she said he was only ever interested in **grinding**.",495,168,gemini-3.1-flash-lite,3,False,"The joke uses relevant skateboarding terminology for wordplay, making it a solid pun that is easy to follow.",ok,,2026-11-27T17:58:01+00:00
+t181,cycling,Sports,A,Tell me a joke about cycling.,gemini-3.1-flash-lite,0.8,"Why can’t a bicycle stand up on its own?
+
+Because it’s **two-tired**.",446,69,gemini-3.1-flash-lite,3,False,"The joke is a classic, well-structured pun that is perfectly on-topic for cycling.",ok,,2026-11-27T17:58:12+00:00
+t182,gymnastics,Sports,A,Tell me a joke about gymnastics.,gemini-3.1-flash-lite,0.8,"Why are gymnasts so good at solving problems?
+
+Because they are great at **turning things around!**",339,99,gemini-3.1-flash-lite,3,False,"The joke uses a simple but effective pun related to gymnastics terminology, making it clear and mildly amusing.",ok,,2026-11-27T17:58:21+00:00
+t183,fishing,Sports,C,"Write a dad joke about fishing. Here are examples of the style:
+- I used to hate facial hair, but then it grew on me.
+- I'm reading a book about anti-gravity. It's impossible to put down.
+- Why don't scientists trust atoms? Because they make up everything.
+Under 25 words.",gemini-3.1-flash-lite,0.8,"I asked the fisherman how he was doing, but he was tight-lipped.",731,64,gemini-3.1-flash-lite,3,False,"The joke uses a clever pun on the phrase tight-lipped in the context of fishing, making it a classic, clear, and harmless play on words.",ok,,2026-11-27T17:58:30+00:00

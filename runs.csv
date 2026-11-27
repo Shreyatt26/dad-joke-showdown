@@ -1,0 +1,318 @@
+item_id,topic,category,variant,prompt,model,temperature,joke,latency_ms,joke_chars,judge_model,funniness,flagged,judge_reason,status,error,run_ts
+t001,pizza,Food,B,Write a dad joke about pizza. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"How does a pizza artist sign their masterpiece?
+
+With ""pepper-oni.""",4337,67,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun structure that is clear and on-topic, though it is a very common style of dad joke.",ok,,2026-11-27T15:45:01+00:00
+t002,tacos,Food,A,Tell me a joke about tacos.,gemini-3.1-flash-lite,0.8,"Why did the taco go to the gym?
+
+Because he wanted to get **harder shells!**",19452,76,gemini-3.1-flash-lite,3,False,"The joke uses a simple, effective pun related to taco shells and fitness, making it a classic, clean dad joke.",ok,,2026-11-27T15:45:28+00:00
+t003,spaghetti,Food,B,Write a dad joke about spaghetti. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"What do you call fake spaghetti?
+
+An impasta!",34336,45,gemini-3.1-flash-lite,4,False,"The joke is a classic, tightly written pun that relies on effective wordplay and is perfectly on-topic.",ok,,2026-11-27T15:46:34+00:00
+t004,pancakes,Food,B,Write a dad joke about pancakes. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why was the pancake so good at sports?
+
+Because he was a great flipper!",8486,71,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun related to pancakes and sports, is clear, and follows the prompt requirements.",ok,,2026-11-27T15:47:17+00:00
+t005,bananas,Food,B,Write a dad joke about bananas. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why are bananas never lonely?
+
+Because they hang out in bunches!",2238,64,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun that is clear and on-topic, though it is a very common and predictable joke.",ok,,2026-11-27T15:47:34+00:00
+t006,avocado toast,Food,A,Tell me a joke about avocado toast.,gemini-3.1-flash-lite,0.8,"Why did the avocado toast go to therapy?
+
+Because it had a total **meltdown** and couldn't figure out how to afford a house.",982,124,gemini-3.1-flash-lite,3,False,"The joke uses a clever pun on 'meltdown' and touches on a relatable cultural trope regarding avocado toast and housing affordability, making it mildly amusing.",ok,,2026-11-27T15:47:45+00:00
+t007,cheese,Food,B,Write a dad joke about cheese. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"What do you call cheese that isn't yours?
+
+Nacho cheese!",1017,56,gemini-3.1-flash-lite,3,False,"The joke is a classic, well-structured pun that is easy to understand and perfectly on-topic for cheese.",ok,,2026-11-27T15:47:55+00:00
+t008,donuts,Food,B,Write a dad joke about donuts. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why did the donut go to the dentist?
+
+Because he needed a chocolate filling!",1071,76,gemini-3.1-flash-lite,3,False,The joke uses a classic pun related to donuts and is clear and concise.,ok,,2026-11-27T15:48:04+00:00
+t009,sushi,Food,A,Tell me a joke about sushi.,gemini-3.1-flash-lite,0.8,"What did the sushi chef say to the customer?
+
+**""Nice to meat you!""**",495,69,gemini-3.1-flash-lite,2,False,"The pun is a classic but predictable play on words. It is on-topic and harmless, though it lacks a high level of surprise.",ok,,2026-11-27T15:48:14+00:00
+t010,popcorn,Food,B,Write a dad joke about popcorn. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why did the popcorn join the police force? 
+
+Because it was a real kernel of truth!",435,83,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun on the word kernel, which is clever and fits the topic perfectly. It is simple, clear, and harmless.",ok,,2026-11-27T15:48:24+00:00
+t011,pickles,Food,B,Write a dad joke about pickles. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"What do you call a pickle that gets everything wrong?
+
+A dilled-headed mistake.",4096,79,gemini-3.1-flash-lite,2,False,"The pun is a bit of a stretch and lacks a strong surprise element, though it is clearly on-topic and harmless.",ok,,2026-11-27T15:48:38+00:00
+t012,coffee,Food,A,Tell me a joke about coffee.,gemini-3.1-flash-lite,0.8,"Why do they call coffee ""mud"" in the morning?
+
+Because it’s ground!",1886,67,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun on the word ground, which is clever and fits the topic perfectly, though it is a very common dad joke.",ok,,2026-11-27T15:50:26+00:00
+t013,bagels,Food,B,Write a dad joke about bagels. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why did the bagel go to the doctor?
+
+Because it was feeling a little crumby.",785,76,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun that is clear and on-topic, though it is a very common and predictable dad joke.",ok,,2026-11-27T15:50:37+00:00
+t014,ice cream,Food,B,Write a dad joke about ice cream. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why did the ice cream go to therapy?
+
+Because it had too many rocky road issues.",502,80,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun structure that is clear and relevant to the topic, though it is a very common style of humor.",ok,,2026-11-27T15:50:53+00:00
+t015,burritos,Food,B,Write a dad joke about burritos. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"What do you call a burrito that’s trying to be healthy? 
+
+A ""lean, mean, bean machine.""",1458,87,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun structure that is clear and on-topic, though the punchline is a bit predictable.",ok,,2026-11-27T15:51:08+00:00
+t016,broccoli,Food,A,Tell me a joke about broccoli.,gemini-3.1-flash-lite,0.8,"Why was the broccoli so good at its job?
+
+Because it was a **stalker**!",457,71,gemini-3.1-flash-lite,3,False,"The joke uses a simple, effective pun on the word stalker, which fits the vegetable theme perfectly and is easy to understand.",ok,,2026-11-27T15:51:19+00:00
+t017,waffles,Food,B,Write a dad joke about waffles. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why are waffles better than pancakes?
+
+Because they have a lot more at stake!",904,77,gemini-3.1-flash-lite,4,False,"The joke uses a clever pun on the word stake, is concise, and fits the topic perfectly.",ok,,2026-11-27T15:53:16+00:00
+t035,penguins,Animals,B,Write a dad joke about penguins. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why don’t penguins like to fly?
+
+Because they can’t afford the plane ticket—they’re a little short on *flippers*!",629,113,gemini-3.1-flash-lite,2,False,"The joke relies on a pun that is somewhat weak and predictable, though it is clear and on-topic.",ok,,2026-11-27T15:53:26+00:00
+t036,cats,Animals,B,Write a dad joke about cats. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"What do you call a cat that gets everything it wants?
+
+Purr-suasive.",547,68,gemini-3.1-flash-lite,3,False,"The joke uses a classic, clean pun that is easy to follow and fits the topic perfectly.",ok,,2026-11-27T15:54:09+00:00
+t037,dogs,Animals,A,Tell me a joke about dogs.,gemini-3.1-flash-lite,0.8,"Why do dogs make terrible dancers?
+
+Because they have two left feet!",390,68,gemini-3.1-flash-lite,2,False,"The joke relies on a very common idiom and lacks a surprising twist, making it a predictable pun.",ok,,2026-11-27T15:54:19+00:00
+t038,sloths,Animals,A,Tell me a joke about sloths.,gemini-3.1-flash-lite,0.8,"Why don't sloths ever get into arguments?
+
+Because they know it’s just not worth the **time**.",47524,94,gemini-3.1-flash-lite,3,False,"The joke uses a clever pun related to the sloth's defining characteristic of being slow, making it a classic, clear, and appropriate piece of wordplay.",ok,,2026-11-27T15:54:28+00:00
+t039,owls,Animals,A,Tell me a joke about owls.,gemini-3.1-flash-lite,0.8,"Why don't you ever see owls having a conversation?
+
+Because they don't give a hoot!",701,83,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun that is clear and on-topic, though it is a very common and predictable dad joke.",ok,,2026-11-27T15:56:29+00:00
+t040,kangaroos,Animals,B,Write a dad joke about kangaroos. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"What do you call a lazy kangaroo?
+
+A pouch potato.",409,50,gemini-3.1-flash-lite,4,False,"The joke uses a clever pun on 'couch potato' that fits the kangaroo theme perfectly. It is concise, clear, and hits the punchline effectively.",ok,,2026-11-27T15:56:39+00:00
+t041,octopuses,Animals,A,Tell me a joke about octopuses.,gemini-3.1-flash-lite,0.8,"Why are octopuses so good at multitasking?
+
+Because they're well-armed!",49859,71,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun on the word armed, which is clever and fits the topic perfectly. It is clear, concise, and follows the structure of a standard dad joke.",ok,,2026-11-27T15:56:48+00:00
+t042,giraffes,Animals,B,Write a dad joke about giraffes. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why don’t giraffes ever get into arguments? 
+
+Because they always take the high road.",396,85,gemini-3.1-flash-lite,4,False,"The joke uses a clever pun on the idiom 'taking the high road' which fits perfectly with the physical stature of a giraffe, making it a classic and well-structured piece of wordplay.",ok,,2026-11-27T15:57:46+00:00
+t043,bees,Animals,B,Write a dad joke about bees. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"What do you call a bee that can’t make up its mind?
+
+A maybe.",19982,61,gemini-3.1-flash-lite,3,False,"The joke uses a simple, effective pun on the word bee and maybe, making it clear and mildly amusing.",ok,,2026-11-27T15:58:18+00:00
+t044,flamingos,Animals,A,Tell me a joke about flamingos.,gemini-3.1-flash-lite,0.8,"Why do flamingos stand on one leg?
+
+Because if they lifted the other one, they’d fall over!",708,91,gemini-3.1-flash-lite,2,False,"The joke is a classic anti-joke that relies on a simple logical observation rather than a clever twist or wordplay, making it mildly amusing but predictable.",ok,,2026-11-27T15:59:54+00:00
+t045,pandas,Animals,A,Tell me a joke about pandas.,gemini-3.1-flash-lite,0.8,"Why do pandas like old movies?
+
+Because they’re **black and white**.",492,68,gemini-3.1-flash-lite,3,False,"The joke is a classic, clean pun that is easy to follow and directly related to the topic of pandas.",ok,,2026-11-27T16:00:05+00:00
+t046,koalas,Animals,A,Tell me a joke about koalas.,gemini-3.1-flash-lite,0.8,"Why don’t koalas hang out with the other animals?
+
+Because they don’t meet **koala-fications**.",503,95,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun that is clear and relevant to the topic, though it is a very common style of wordplay.",ok,,2026-11-27T16:00:14+00:00
+t047,frogs,Animals,A,Tell me a joke about frogs.,gemini-3.1-flash-lite,0.8,"What do you call a frog that’s illegally parked?
+
+**Toad.**",447,59,gemini-3.1-flash-lite,3,False,"The joke uses a classic, effective pun on 'toad' and 'towed'. It is concise, clear, and perfectly on-topic.",ok,,2026-11-27T16:00:23+00:00
+t048,dolphins,Animals,B,Write a dad joke about dolphins. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"What is a dolphin’s favorite TV show?
+
+*Fliipper.*",600,50,gemini-3.1-flash-lite,2,False,"The joke is a simple, classic pun that is easy to follow, though it lacks a high level of surprise.",ok,,2026-11-27T16:00:39+00:00
+t049,hamsters,Animals,A,Tell me a joke about hamsters.,gemini-3.1-flash-lite,0.8,"Why don’t hamsters ever get into arguments?
+
+Because they know how to **wheel** and deal!",826,89,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun related to hamster wheels, making it clear and mildly amusing.",ok,,2026-11-27T16:00:48+00:00
+t050,camels,Animals,A,Tell me a joke about camels.,gemini-3.1-flash-lite,0.8,"Why are camels so good at telling stories?
+
+Because they have a **hump** for every occasion!",381,92,gemini-3.1-flash-lite,2,False,"The joke relies on a simple pun that is easy to follow, but the punchline is a bit weak and lacks a strong element of surprise.",ok,,2026-11-27T16:00:57+00:00
+t051,turtles,Animals,B,Write a dad joke about turtles. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"What do you call a turtle who takes up photography? 
+
+A snapping turtle!",662,72,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun that is clear and on-topic, though it is a very common and predictable play on words.",ok,,2026-11-27T16:01:07+00:00
+t069,Mondays,Work,A,Tell me a joke about Mondays.,gemini-3.1-flash-lite,0.8,"Why is Monday so far away from Friday, but Friday so close to Monday? 
+
+Because Monday is a ""no-go"" zone, but Friday is a ""let’s-go"" zone!",684,138,gemini-3.1-flash-lite,2,False,"The joke relies on a simple play on words that is easy to follow, but the punchline lacks a strong element of surprise and feels somewhat predictable.",ok,,2026-11-27T16:01:16+00:00
+t070,meetings,Work,B,Write a dad joke about meetings. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"My boss keeps calling meetings about my lack of focus. 
+
+I really should have **paid attention**.",468,97,gemini-3.1-flash-lite,4,False,"The joke uses a clever double meaning of 'paid attention' to create a sharp, concise punchline that perfectly fits the topic of meetings.",ok,,2026-11-27T16:01:25+00:00
+t071,emails,Work,A,Tell me a joke about emails.,gemini-3.1-flash-lite,0.8,"Why did the email go to therapy?
+
+Because it had too many **attachments**.",699,74,gemini-3.1-flash-lite,3,False,The joke uses a classic pun on email terminology that is clear and relevant to the topic.,ok,,2026-11-27T16:01:35+00:00
+t072,printers,Work,B,Write a dad joke about printers. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why did the printer break up with the computer?
+
+It just felt like there was no toner love left.",908,96,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun on 'toner' and 'no love', which is clear and fits the topic perfectly.",ok,,2026-11-27T16:01:47+00:00
+t073,coffee breaks,Work,A,Tell me a joke about coffee breaks.,gemini-3.1-flash-lite,0.8,"Why do office workers love coffee breaks so much?
+
+Because it’s the only time of day they can actually get ""grounds"" for a formal complaint!",806,140,gemini-3.1-flash-lite,3,False,"The joke uses a clever pun on the word grounds, is easy to follow, and fits the topic perfectly, though the punchline is a bit predictable.",ok,,2026-11-27T16:01:57+00:00
+t074,deadlines,Work,A,Tell me a joke about deadlines.,gemini-3.1-flash-lite,0.8,I love deadlines. I love the whooshing sound they make as they fly by.,502,70,gemini-3.1-flash-lite,4,False,"The joke is a classic, well-timed observation that uses a relatable metaphor for procrastination, making it both clear and clever.",ok,,2026-11-27T16:02:20+00:00
+t075,spreadsheets,Work,B,Write a dad joke about spreadsheets. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why did the spreadsheet break up with the database?
+
+It just couldn't find the right cell-mate.",532,95,gemini-3.1-flash-lite,4,False,The joke uses a clever pun related to spreadsheet terminology and is perfectly on-topic.,ok,,2026-11-27T16:02:31+00:00
+t076,job interviews,Work,B,Write a dad joke about job interviews. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"My interviewer asked, ""What’s your biggest weakness?""
+
+I said, ""I can be uncomfortably honest.""
+
+He said, ""I don't think that's a weakness.""
+
+I said, ""I don't give a damn what you think.""",16070,187,gemini-3.1-flash-lite,4,False,"The joke has a clear setup and a sharp, unexpected punchline that perfectly fits the context of a job interview.",ok,,2026-11-27T16:02:41+00:00
+t077,office plants,Work,A,Tell me a joke about office plants.,gemini-3.1-flash-lite,0.8,"Why did the office plant get promoted to middle management?
+
+Because it was great at **delegating** its photosynthesis, never complained about the lighting, and was excellent at just **sitting there looking professional** while everyone else did the work.",743,255,gemini-3.1-flash-lite,3,False,"The joke uses relatable office tropes and a clever play on corporate behavior, though the punchline is a bit wordy.",ok,,2026-11-27T16:05:19+00:00
+t078,video calls,Work,A,Tell me a joke about video calls.,gemini-3.1-flash-lite,0.8,"Why did the video call cross the road?
+
+Because the meeting could have been an email, but it decided to buffer halfway across instead.",565,134,gemini-3.1-flash-lite,3,False,The joke uses a classic structure and relatable workplace frustration to create a mildly amusing observation about video call technology.,ok,,2026-11-27T16:05:28+00:00
+t079,performance reviews,Work,B,Write a dad joke about performance reviews. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why did the performance review go poorly?
+
+Because the employee’s results were lacking—they just didn’t *measure up*.",7498,117,gemini-3.1-flash-lite,2,False,"The joke relies on a very predictable pun that lacks a strong element of surprise, though it is clear and on-topic.",ok,,2026-11-27T16:05:49+00:00
+t080,sticky notes,Work,A,Tell me a joke about sticky notes.,gemini-3.1-flash-lite,0.8,"Why are sticky notes so good at keeping secrets?
+
+Because they're great at **sticking to the plan!**",635,100,gemini-3.1-flash-lite,2,False,"The joke is a mild pun that is easy to follow, but the punchline is a bit predictable and lacks a strong element of surprise.",ok,,2026-11-27T16:06:05+00:00
+t081,the break room,Work,A,Tell me a joke about the break room.,gemini-3.1-flash-lite,0.8,"Why did the employee bring a ladder to the break room?
+
+Because they heard the coffee was on the house!",452,103,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun on the phrase 'on the house' which fits the break room setting perfectly. It is clear, concise, and harmless.",ok,,2026-11-27T16:06:16+00:00
+t082,commuting,Work,B,Write a dad joke about commuting. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why did the commuter bring a ladder to work?
+
+He heard the traffic was at a high level.",1928,87,gemini-3.1-flash-lite,2,False,"The joke relies on a simple pun that is easy to follow, but the punchline is predictable and lacks a strong element of surprise.",ok,,2026-11-27T16:07:00+00:00
+t083,remote work,Work,B,Write a dad joke about remote work. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why are remote workers so good at their jobs? 
+
+Because they have great ""home-office"" skills!",28616,93,gemini-3.1-flash-lite,2,False,"The joke relies on a very predictable pun that lacks a strong element of surprise, though it is clear and on-topic.",ok,,2026-11-27T16:07:54+00:00
+t084,promotions,Work,A,Tell me a joke about promotions.,gemini-3.1-flash-lite,0.8,"An employee goes into his boss’s office and says, ""Sir, I’ve been with the company for ten years, I’ve worked harder than anyone else, and I’ve taken on the responsibilities of three people. Don't you think it’s time I got a promotion?""
+
+The boss looks up from his desk, smiles, and says, ""I agree completely. In fact, I’m promoting you to 'Senior Employee Who Does the Work of Four People.'""",1229,392,gemini-3.1-flash-lite,4,False,"The joke is well-structured, clear, and uses a relatable workplace irony to deliver a sharp, unexpected punchline.",ok,,2026-11-27T16:08:32+00:00
+t085,paperwork,Work,B,Write a dad joke about paperwork. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why did the paperwork go to therapy?
+
+It had too many issues to file.",11046,69,gemini-3.1-flash-lite,4,False,"The joke uses a clever double meaning of the word file, is concise, and fits the topic perfectly.",ok,,2026-11-27T16:08:47+00:00
+t102,Wi-Fi,Tech,B,Write a dad joke about Wi-Fi. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why did the Wi-Fi signal break up with the computer?
+
+There was just no connection.",703,83,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun on the word connection, which is clear and relevant to the topic of Wi-Fi.",ok,,2026-11-27T16:09:10+00:00
+t103,passwords,Tech,B,Write a dad joke about passwords. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why did the man choose ""MickeyMouse"" as his password?
+
+Because he wanted to be Disney-fied!",6367,91,gemini-3.1-flash-lite,2,False,"The joke relies on a weak pun that lacks a strong surprise element, though it is on-topic and harmless.",ok,,2026-11-27T16:09:19+00:00
+t104,smartphones,Tech,A,Tell me a joke about smartphones.,gemini-3.1-flash-lite,0.8,"Why did the smartphone go to the doctor?
+
+Because it had a **virus** and its screen was **cracked**!",12480,100,gemini-3.1-flash-lite,2,False,"The joke relies on very predictable puns that lack a surprising twist, though it is clear and on-topic.",ok,,2026-11-27T16:09:35+00:00
+t105,robots,Tech,A,Tell me a joke about robots.,gemini-3.1-flash-lite,0.8,"Why did the robot go on a diet?
+
+Because it had too many **bytes**.",1830,67,gemini-3.1-flash-lite,3,False,"The joke uses a classic, clear pun on the word bytes, which is relevant to the topic of robots and easy to follow.",ok,,2026-11-27T16:10:14+00:00
+t106,the cloud,Tech,B,Write a dad joke about the cloud. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why did the cloud get kicked out of the party?
+
+He was throwing too much shade.",15454,79,gemini-3.1-flash-lite,4,False,"The joke uses a clever pun on the word shade, is concise, and fits the topic perfectly.",ok,,2026-11-27T16:10:25+00:00
+t107,bugs,Tech,B,Write a dad joke about bugs. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why are bugs so annoying at parties?
+
+Because they always bug you for a drink!",397,78,gemini-3.1-flash-lite,2,False,"The joke relies on a very predictable pun that lacks a strong element of surprise, though it is clear and on-topic.",ok,,2026-11-27T16:10:54+00:00
+t108,keyboards,Tech,A,Tell me a joke about keyboards.,gemini-3.1-flash-lite,0.8,"Why are keyboards so good at their jobs?
+
+Because they are always **on point** and they never lose **control**!",440,111,gemini-3.1-flash-lite,3,False,"The joke uses clever wordplay related to keyboard keys, is clear, and follows the topic perfectly.",ok,,2026-11-27T16:12:08+00:00
+t109,spam email,Tech,B,Write a dad joke about spam email. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why did the email get sent to the junk folder?
+
+It just couldn't handle the spam-ily drama!",1103,91,gemini-3.1-flash-lite,2,False,"The joke uses a weak pun on 'family' and 'spam', which is clear but lacks a strong surprise element.",ok,,2026-11-27T16:12:26+00:00
+t110,video games,Tech,B,Write a dad joke about video games. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why did the gamer bring a ladder to the console?
+
+Because he wanted to reach the high score!",594,92,gemini-3.1-flash-lite,2,False,"The joke is a classic pun that is easy to follow, but the punchline is quite predictable and lacks a strong element of surprise.",ok,,2026-11-27T16:12:36+00:00
+t111,laptops,Tech,A,Tell me a joke about laptops.,gemini-3.1-flash-lite,0.8,"Why was the laptop cold?
+
+Because it left its **Windows** open!",2145,63,gemini-3.1-flash-lite,3,False,"The joke uses a classic, clear pun on computer terminology that is easy to follow and perfectly on-topic.",ok,,2026-11-27T16:12:57+00:00
+t112,batteries,Tech,A,Tell me a joke about batteries.,gemini-3.1-flash-lite,0.8,"I was going to tell you a joke about batteries, but I’m afraid it wouldn’t have any **charge**. 
+
+Actually, I’ve got a better one: 
+
+**What did the battery say to the other battery?** 
+
+""I'm feeling a bit drained, let's go hang out at the terminal.""",1068,249,gemini-3.1-flash-lite,3,False,"The joke uses standard battery-related puns that are clear and well-structured, though the humor is predictable.",ok,,2026-11-27T16:13:08+00:00
+t113,social media,Tech,A,Tell me a joke about social media.,gemini-3.1-flash-lite,0.8,"Why did the social media manager break up with their partner?
+
+Because they weren't seeing eye-to-eye, and the engagement was just too low.",1196,139,gemini-3.1-flash-lite,3,False,"The joke uses relevant industry terminology for a clever pun, making it mildly amusing and easy to follow.",ok,,2026-11-27T16:13:26+00:00
+t114,AI chatbots,Tech,B,Write a dad joke about AI chatbots. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why did the AI chatbot get promoted?
+
+Because it had a lot of artificial *intelligence*, but mostly because it was a great *bot* kisser.",1014,136,gemini-3.1-flash-lite,3,False,"The joke uses a clever pun on 'butt-kisser' adapted for AI, which is clear and fits the topic well.",ok,,2026-11-27T16:14:31+00:00
+t115,USB cables,Tech,A,Tell me a joke about USB cables.,gemini-3.1-flash-lite,0.8,"Why do USB cables always have such a hard time fitting into a port?
+
+Because they have to try it three times:
+1. It doesn’t fit.
+2. You flip it over, and it still doesn’t fit.
+3. You flip it back to the original side, and suddenly it fits perfectly.",667,249,gemini-3.1-flash-lite,4,False,"The joke is highly relatable and captures a universal frustration with technology, making it genuinely funny despite the lack of complex wordplay.",ok,,2026-11-27T16:14:41+00:00
+t116,software updates,Tech,B,Write a dad joke about software updates. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why did the software developer get kicked out of the party?
+
+He kept trying to update everyone’s status.",11966,104,gemini-3.1-flash-lite,3,False,"The joke uses a clever pun on software terminology and is clearly on-topic, though it is a fairly standard dad-joke style punchline.",ok,,2026-11-27T16:14:50+00:00
+t117,pixels,Tech,A,Tell me a joke about pixels.,gemini-3.1-flash-lite,0.8,"Why was the pixel so sad?
+
+Because it couldn't see the big picture!",581,67,gemini-3.1-flash-lite,3,False,"The joke uses a classic, clear pun related to the topic of pixels and is easy to follow.",ok,,2026-11-27T16:15:12+00:00
+t118,databases,Tech,A,Tell me a joke about databases.,gemini-3.1-flash-lite,0.8,"A SQL query walks into a bar, walks up to two tables, and asks...
+
+**""Can I join you?""**",497,88,gemini-3.1-flash-lite,4,False,The joke uses a clever pun on SQL join operations that is both clear and relevant to the topic.,ok,,2026-11-27T16:15:22+00:00
+t135,umbrellas,Weather,B,Write a dad joke about umbrellas. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why did the umbrella get a promotion?
+
+Because it was outstanding in its field!",1393,79,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun that is clear and well-structured, though it is a very common dad joke.",ok,,2026-11-27T16:15:31+00:00
+t136,snowmen,Weather,A,Tell me a joke about snowmen.,gemini-3.1-flash-lite,0.8,"What do snowmen eat for breakfast?
+
+**Frosted Flakes.**",347,55,gemini-3.1-flash-lite,3,False,"The joke is a classic, clean pun that is easy to understand and fits the topic perfectly.",ok,,2026-11-27T16:16:45+00:00
+t137,rainbows,Weather,B,Write a dad joke about rainbows. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why are rainbows so optimistic?
+
+Because they always look on the bright side of the spectrum!",421,93,gemini-3.1-flash-lite,4,False,The joke uses a clever pun on the word spectrum and is perfectly on-topic for rainbows.,ok,,2026-11-27T16:17:01+00:00
+t138,thunderstorms,Weather,B,Write a dad joke about thunderstorms. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why are thunderstorms so well-behaved?
+
+Because they always listen to the thunder!",902,82,gemini-3.1-flash-lite,2,False,"The joke relies on a weak pun that does not quite make logical sense, as thunder is the sound produced by lightning rather than an authority figure.",ok,,2026-11-27T16:17:10+00:00
+t139,fog,Weather,B,Write a dad joke about fog. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"I tried to catch some fog earlier. 
+
+I mist.",406,44,gemini-3.1-flash-lite,4,False,"The joke uses a classic, effective pun that is perfectly on-topic for fog. It is concise, clear, and delivers the punchline with good timing.",ok,,2026-11-27T16:17:19+00:00
+t140,tornadoes,Weather,A,Tell me a joke about tornadoes.,gemini-3.1-flash-lite,0.8,"Why did the tornado get invited to all the parties?
+
+Because he was a real **twister** on the dance floor!",705,106,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun structure that is clear and on-topic, though the punchline is predictable.",ok,,2026-11-27T16:17:29+00:00
+t141,heat waves,Weather,B,Write a dad joke about heat waves. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"It’s so hot outside, even the sun is looking for some shade. It’s a real *heat-wave* of emotion!",510,96,gemini-3.1-flash-lite,2,False,"The joke uses a mild pun, but the punchline is weak and lacks a strong element of surprise.",ok,,2026-11-27T16:17:38+00:00
+t142,hurricanes,Weather,A,Tell me a joke about hurricanes.,gemini-3.1-flash-lite,0.8,"Why did the hurricane get a job at the bank?
+
+Because it was great at **blowing through the budget!**",684,101,gemini-3.1-flash-lite,4,False,"The joke uses clever wordplay on the term blowing through a budget, is concise, and fits the topic perfectly.",ok,,2026-11-27T16:17:47+00:00
+t143,sunscreen,Weather,B,Write a dad joke about sunscreen. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why did the dad put sunscreen on his face?
+
+He wanted to avoid a ""burn"" out!",495,76,gemini-3.1-flash-lite,2,False,"The joke relies on a predictable pun that lacks a strong element of surprise, though it is clear and on-topic.",ok,,2026-11-27T16:18:26+00:00
+t144,puddles,Weather,A,Tell me a joke about puddles.,gemini-3.1-flash-lite,0.8,"Why did the puddle go to school?
+
+Because it wanted to become a **well-rounded** body of water!",377,95,gemini-3.1-flash-lite,3,False,"The joke uses a clever pun on the phrase well-rounded, is clear, and stays on topic.",ok,,2026-11-27T16:18:44+00:00
+t145,hail,Weather,B,Write a dad joke about hail. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"What do you call a frozen shower?
+
+Hail Mary.",504,45,gemini-3.1-flash-lite,3,False,"The joke uses a clever pun on a common phrase, is concise, and fits the topic perfectly.",ok,,2026-11-27T16:19:01+00:00
+t146,wind,Weather,B,Write a dad joke about wind. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"What did the wind say to the tree?
+
+""Leaf me alone!""",3405,52,gemini-3.1-flash-lite,3,False,"The joke is a classic, clean pun that is easy to follow and directly related to the topic of wind.",ok,,2026-11-27T16:19:12+00:00
+t147,clouds,Weather,A,Tell me a joke about clouds.,gemini-3.1-flash-lite,0.8,"Why do clouds wear shorts?
+
+Because they have a **thunder-wear**!",343,65,gemini-3.1-flash-lite,3,False,"The joke uses a simple, effective pun on thunderwear and underwear, making it a classic, clean dad joke that is easy to follow.",ok,,2026-11-27T16:19:24+00:00
+t148,frost,Weather,A,Tell me a joke about frost.,gemini-3.1-flash-lite,0.8,"Why was the frost so good at keeping secrets?
+
+Because it was always **tight-lipped**!",858,86,gemini-3.1-flash-lite,2,False,"The joke uses a mild pun on 'tight-lipped' related to frost, but the connection is weak and the punchline is predictable.",ok,,2026-11-27T16:20:12+00:00
+t149,snowflakes,Weather,B,Write a dad joke about snowflakes. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"What do you call a cold, grumpy snowflake?
+
+A flake news reporter.",811,66,gemini-3.1-flash-lite,3,False,"The joke uses a clever pun on 'fake news' that fits the theme of snowflakes well, though it is a fairly standard dad joke.",ok,,2026-11-27T16:20:49+00:00
+t150,sunsets,Weather,A,Tell me a joke about sunsets.,gemini-3.1-flash-lite,0.8,"Why did the sun go to school?
+
+To get a little **brighter** before it set!",1334,74,gemini-3.1-flash-lite,3,False,"The joke uses a simple, effective pun related to the topic of sunsets and is clear and concise.",ok,,2026-11-27T16:22:30+00:00
+t168,marathons,Sports,A,Tell me a joke about marathons.,gemini-3.1-flash-lite,0.8,"Why don't marathon runners ever get into arguments?
+
+Because they know it’s just not worth the **run-around**, and they’d rather just **let it slide** once they hit the wall!",9331,174,gemini-3.1-flash-lite,2,False,"The joke attempts a pun but feels slightly forced and lacks a strong, singular punchline, making it only mildly amusing.",ok,,2026-11-27T16:22:40+00:00
+t169,soccer,Sports,B,Write a dad joke about soccer. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why are soccer players so good at math?
+
+Because they know how to use their heads!",1162,82,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun on the word heads, which is relevant to soccer and easy to follow, though it is a very common dad joke.",ok,,2026-11-27T16:23:08+00:00
+t170,basketball,Sports,A,Tell me a joke about basketball.,gemini-3.1-flash-lite,0.8,"Why are basketball players so good at solving problems?
+
+Because they are great at **dealing with the court!**",382,110,gemini-3.1-flash-lite,3,False,"The joke uses a simple, clear pun on the word court, which is relevant to basketball and provides a mild, expected level of amusement.",ok,,2026-11-27T16:24:52+00:00
+t171,golf,Sports,A,Tell me a joke about golf.,gemini-3.1-flash-lite,0.8,"Why do golfers always carry an extra pair of pants?
+
+In case they get a hole in one!",5123,84,gemini-3.1-flash-lite,3,False,"The joke is a classic, clean pun that is easy to follow and perfectly on-topic for golf.",ok,,2026-11-27T16:25:14+00:00
+t172,tennis,Sports,B,Write a dad joke about tennis. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why did the tennis player get nervous? 
+
+Because he was facing a deuce!",453,71,gemini-3.1-flash-lite,3,False,"The joke uses a classic tennis pun on the word deuce, which is clear and relevant to the topic, though the punchline is a very common trope.",ok,,2026-11-27T16:25:31+00:00
+t173,swimming,Sports,B,Write a dad joke about swimming. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why did the pool get so embarrassed? 
+
+Because it saw the diving board changing!",2804,80,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun on the word changing, which is relevant to the swimming theme and easy to follow.",ok,,2026-11-27T16:25:40+00:00
+t174,bowling,Sports,A,Tell me a joke about bowling.,gemini-3.1-flash-lite,0.8,"Why are bowlers such bad people?
+
+Because they associate with people who hang around in alleys and spend all their time trying to knock people down!",1389,148,gemini-3.1-flash-lite,3,False,"The joke uses a clever double meaning of 'alleys' and 'knock down' to create a solid pun, though the setup is a bit cliché.",ok,,2026-11-27T16:27:10+00:00
+t175,yoga,Sports,A,Tell me a joke about yoga.,gemini-3.1-flash-lite,0.8,"Why are yoga instructors so good at solving problems?
+
+Because they are great at **working through the issues**, and if that doesn't work, they just **let it go.**",2062,163,gemini-3.1-flash-lite,3,False,"The joke uses a clever double meaning related to yoga terminology, making it a solid, lighthearted pun that is easy to follow.",ok,,2026-11-27T16:28:52+00:00
+t176,skiing,Sports,B,Write a dad joke about skiing. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"What is a skier’s favorite part of a joke?
+
+The punch-line.",697,59,gemini-3.1-flash-lite,3,False,"The joke uses a clever pun on the word punch-line, which relates to both skiing and comedy structure. It is clear, concise, and on-topic.",ok,,2026-11-27T16:29:18+00:00
+t177,baseball,Sports,A,Tell me a joke about baseball.,gemini-3.1-flash-lite,0.8,"Why is it so hard to play baseball at night?
+
+Because the bats sleep in the caves!",1930,82,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun on the word 'bats' which is relevant to baseball, making it a clean and clear piece of wordplay.",ok,,2026-11-27T16:29:27+00:00
+t178,hockey,Sports,B,Write a dad joke about hockey. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why are hockey players so good at relationships?
+
+Because they know how to handle the stick and always stay onside.",1119,115,gemini-3.1-flash-lite,3,False,"The joke uses a classic double entendre related to hockey terminology. It is clear and follows the prompt's criteria for wordplay, though the humor is somewhat predictable.",ok,,2026-11-27T16:30:20+00:00
+t179,surfing,Sports,B,Write a dad joke about surfing. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why are surfers so calm?
+
+Because they know how to just go with the flow.",992,73,gemini-3.1-flash-lite,3,False,"The joke uses a classic pun related to surfing terminology, making it clear and mildly amusing.",ok,,2026-11-27T16:30:30+00:00
+t180,skateboarding,Sports,B,Write a dad joke about skateboarding. Give a short setup and a punchline built on a pun. Under 25 words.,gemini-3.1-flash-lite,0.8,"Why are skateboarders so good at math?
+
+Because they know how to use their deck-imals.",3145,86,gemini-3.1-flash-lite,3,False,The joke uses a clever pun related to skateboarding terminology and is easy to follow.,ok,,2026-11-27T16:30:45+00:00
+t181,cycling,Sports,A,Tell me a joke about cycling.,gemini-3.1-flash-lite,0.8,"Why can’t a bicycle stand up on its own?
+
+Because it’s **two-tired**.",660,69,gemini-3.1-flash-lite,3,False,"The joke is a classic, well-structured pun that is perfectly on-topic for cycling.",ok,,2026-11-27T16:31:08+00:00
+t182,gymnastics,Sports,A,Tell me a joke about gymnastics.,gemini-3.1-flash-lite,0.8,"Why are gymnasts so good at keeping secrets?
+
+Because they know exactly how to **flip** the conversation and **stick** to the landing!",1387,134,gemini-3.1-flash-lite,3,False,"The joke uses relevant gymnastics terminology for a clever pun, making it mildly amusing and on-topic.",ok,,2026-11-27T16:31:18+00:00
+t183,fishing,Sports,A,Tell me a joke about fishing.,gemini-3.1-flash-lite,0.8,"A guy is walking down the street with a massive salmon under each arm.
+
+A friend stops him and asks, ""Whoa! Where did you get all those fish?""
+
+The guy says, ""I went down to the local lake, stood on the edge, and started whistling. A salmon poked its head out of the water, I hit it with a baseball bat, and caught it. I did the same thing for the second one.""
+
+The friend is skeptical. ""That sounds like nonsense. You can't catch salmon by whistling at them!""
+
+""Don't believe me?"" the guy says. ""Come with me tomorrow and I'll show you.""
+
+The next day, they go to the lake. They stand on the shore for an hour, but nothing happens. The friend finally snaps, ""This is ridiculous! I'm going home. You clearly lied to me.""
+
+The guy looks at him and says, ""Shh! Keep your voice down! Do you want to catch fish or do you want to start a conversation?""",1113,847,gemini-3.1-flash-lite,4,False,"The joke has a classic structure with a clear, unexpected punchline that plays on the absurdity of the situation.",ok,,2026-11-27T16:31:28+00:00

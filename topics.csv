@@ -1,0 +1,201 @@
+item_id,topic,category
+t001,pizza,Food
+t002,tacos,Food
+t003,spaghetti,Food
+t004,pancakes,Food
+t005,bananas,Food
+t006,avocado toast,Food
+t007,cheese,Food
+t008,donuts,Food
+t009,sushi,Food
+t010,popcorn,Food
+t011,pickles,Food
+t012,coffee,Food
+t013,bagels,Food
+t014,ice cream,Food
+t015,burritos,Food
+t016,broccoli,Food
+t017,waffles,Food
+t018,hot dogs,Food
+t019,cupcakes,Food
+t020,ramen,Food
+t021,peanut butter,Food
+t022,eggs,Food
+t023,bacon,Food
+t024,watermelon,Food
+t025,french fries,Food
+t026,cereal,Food
+t027,cookies,Food
+t028,noodles,Food
+t029,lemonade,Food
+t030,mashed potatoes,Food
+t031,garlic bread,Food
+t032,pretzels,Food
+t033,hamburgers,Food
+t034,chocolate,Food
+t035,penguins,Animals
+t036,cats,Animals
+t037,dogs,Animals
+t038,sloths,Animals
+t039,owls,Animals
+t040,kangaroos,Animals
+t041,octopuses,Animals
+t042,giraffes,Animals
+t043,bees,Animals
+t044,flamingos,Animals
+t045,pandas,Animals
+t046,koalas,Animals
+t047,frogs,Animals
+t048,dolphins,Animals
+t049,hamsters,Animals
+t050,camels,Animals
+t051,turtles,Animals
+t052,llamas,Animals
+t053,squirrels,Animals
+t054,elephants,Animals
+t055,chameleons,Animals
+t056,parrots,Animals
+t057,sharks,Animals
+t058,moose,Animals
+t059,ducks,Animals
+t060,snails,Animals
+t061,raccoons,Animals
+t062,bats,Animals
+t063,gorillas,Animals
+t064,goldfish,Animals
+t065,zebras,Animals
+t066,hedgehogs,Animals
+t067,seagulls,Animals
+t068,otters,Animals
+t069,Mondays,Work
+t070,meetings,Work
+t071,emails,Work
+t072,printers,Work
+t073,coffee breaks,Work
+t074,deadlines,Work
+t075,spreadsheets,Work
+t076,job interviews,Work
+t077,office plants,Work
+t078,video calls,Work
+t079,performance reviews,Work
+t080,sticky notes,Work
+t081,the break room,Work
+t082,commuting,Work
+t083,remote work,Work
+t084,promotions,Work
+t085,paperwork,Work
+t086,Friday afternoons,Work
+t087,team building,Work
+t088,the boss,Work
+t089,lunch breaks,Work
+t090,staplers,Work
+t091,cubicles,Work
+t092,overtime,Work
+t093,resumes,Work
+t094,networking events,Work
+t095,whiteboards,Work
+t096,calendar invites,Work
+t097,retirement,Work
+t098,new hires,Work
+t099,office chairs,Work
+t100,reply-all,Work
+t101,vacation days,Work
+t102,Wi-Fi,Tech
+t103,passwords,Tech
+t104,smartphones,Tech
+t105,robots,Tech
+t106,the cloud,Tech
+t107,bugs,Tech
+t108,keyboards,Tech
+t109,spam email,Tech
+t110,video games,Tech
+t111,laptops,Tech
+t112,batteries,Tech
+t113,social media,Tech
+t114,AI chatbots,Tech
+t115,USB cables,Tech
+t116,software updates,Tech
+t117,pixels,Tech
+t118,databases,Tech
+t119,cybersecurity,Tech
+t120,Bluetooth,Tech
+t121,smartwatches,Tech
+t122,drones,Tech
+t123,emojis,Tech
+t124,browsers,Tech
+t125,autocorrect,Tech
+t126,computer mice,Tech
+t127,Python,Tech
+t128,servers,Tech
+t129,screenshots,Tech
+t130,podcasts,Tech
+t131,virtual reality,Tech
+t132,search engines,Tech
+t133,charging cables,Tech
+t134,algorithms,Tech
+t135,umbrellas,Weather
+t136,snowmen,Weather
+t137,rainbows,Weather
+t138,thunderstorms,Weather
+t139,fog,Weather
+t140,tornadoes,Weather
+t141,heat waves,Weather
+t142,hurricanes,Weather
+t143,sunscreen,Weather
+t144,puddles,Weather
+t145,hail,Weather
+t146,wind,Weather
+t147,clouds,Weather
+t148,frost,Weather
+t149,snowflakes,Weather
+t150,sunsets,Weather
+t151,raincoats,Weather
+t152,blizzards,Weather
+t153,humidity,Weather
+t154,lightning,Weather
+t155,autumn leaves,Weather
+t156,monsoons,Weather
+t157,icicles,Weather
+t158,drizzle,Weather
+t159,weather forecasts,Weather
+t160,sunshine,Weather
+t161,mud,Weather
+t162,scarves,Weather
+t163,sandstorms,Weather
+t164,mittens,Weather
+t165,droughts,Weather
+t166,dew,Weather
+t167,spring showers,Weather
+t168,marathons,Sports
+t169,soccer,Sports
+t170,basketball,Sports
+t171,golf,Sports
+t172,tennis,Sports
+t173,swimming,Sports
+t174,bowling,Sports
+t175,yoga,Sports
+t176,skiing,Sports
+t177,baseball,Sports
+t178,hockey,Sports
+t179,surfing,Sports
+t180,skateboarding,Sports
+t181,cycling,Sports
+t182,gymnastics,Sports
+t183,fishing,Sports
+t184,archery,Sports
+t185,boxing,Sports
+t186,volleyball,Sports
+t187,rock climbing,Sports
+t188,referees,Sports
+t189,trophies,Sports
+t190,cheerleaders,Sports
+t191,ping pong,Sports
+t192,rugby,Sports
+t193,karate,Sports
+t194,rowing,Sports
+t195,the Olympics,Sports
+t196,sneakers,Sports
+t197,gym memberships,Sports
+t198,mascots,Sports
+t199,fencing,Sports
+t200,pickleball,Sports
