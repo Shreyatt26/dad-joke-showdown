@@ -7,7 +7,7 @@ Do structured prompts make an LLM write funnier dad jokes than a plain prompt? T
 | Experiment | Plain (A) | Treatment | Treatment minus A (95% CI) | Flagged rate | Decision |
 |---|---|---|---|---|---|
 | v1: pun template (B), n = 49 / 51 | 2.94 | 2.96 | +0.02 (−0.23 to +0.27) | 0% vs 0% | Don't ship |
-| v2: few-shot (C), n = 50 / 50 | 2.96 | 3.08 | +0.12 (−0.15 to +0.39) | 0% vs 4% | Don't ship |
+| v2: few-shot (C), n = 50 / 50 | 2.96 | 3.08 | +0.12 (−0.14 to +0.38) | 0% vs 4% | Don't ship |
 
 Primary metric: funniness, scored 1–5 by an LLM judge. A treatment ships only if the CI's lower bound is above 0 and the flagged rate is no more than 2 points worse. The judge agreed moderately with my blind ratings of 20 jokes (Pearson r = 0.46, 95% CI 0.02 to 0.75).
 
