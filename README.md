@@ -6,9 +6,15 @@ Do structured prompts make an LLM write funnier dad jokes than a plain prompt? T
 
 **Skills Demonstrated:** SQL (Big Query), Python, A/B test design, confidence intervals, Power BI (DAX, data modeling), data storytelling.
 
-**Result:** neither structured prompt beat the plain one.
+## Dashboard
 
-**Live Dashboard:** https://shreyatt26.github.io/dad-joke-showdown/
+**The decision** <img width="1121" height="641" alt="image" src="https://github.com/user-attachments/assets/0c89e79f-beee-47e2-b173-e92aa46f24bd" />
+**Diagnostics** <img width="1121" height="641" alt="image" src="https://github.com/user-attachments/assets/b168f2b7-657a-4031-bd6f-e1a747847ed9" />
+**Judge vs humans** <img width="1120" height="641" alt="image" src="https://github.com/user-attachments/assets/6d674d19-6a3e-4a5f-8432-4db110578457" />
+
+**Interactive version** (https://shreyatt26.github.io/dad-joke-showdown/)
+
+**Result:** neither structured prompt beat the plain one.
 
 | Experiment | Plain (A) | Treatment | Treatment minus A (95% CI) | Flagged rate | Decision |
 |---|---|---|---|---|---|
