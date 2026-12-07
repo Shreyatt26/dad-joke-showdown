@@ -2,6 +2,10 @@
 
 Do structured prompts make an LLM write funnier dad jokes than a plain prompt? This project tests that with two randomized A/B experiments, an LLM-as-judge, a blind human check and BigQuery analysis.
 
+**Business Framing:** A content team wants to know whether a more elaborate prompt is worth shipping. This project answers that with an experiment instead of opinion.
+
+**Skills Demonstrated:** SQL (Big Query), Python, A/B test design, confidence intervals, Power BI (DAX, data modeling), data storytelling.
+
 **Result:** neither structured prompt beat the plain one.
 
 **Live Dashboard:** https://shreyatt26.github.io/dad-joke-showdown/
