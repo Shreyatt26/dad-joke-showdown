@@ -4,6 +4,8 @@ Do structured prompts make an LLM write funnier dad jokes than a plain prompt? T
 
 **Result:** neither structured prompt beat the plain one.
 
+**Live Dashboard:** https://shreyatt26.github.io/dad-joke-showdown/
+
 | Experiment | Plain (A) | Treatment | Treatment minus A (95% CI) | Flagged rate | Decision |
 |---|---|---|---|---|---|
 | v1: pun template (B), n = 49 / 51 | 2.94 | 2.96 | +0.02 (−0.23 to +0.27) | 0% vs 0% | Don't ship |
